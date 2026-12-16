@@ -1,47 +1,26 @@
 # Microsoft SharePoint Framework Training Module - Leverage Microsoft Graph & third-party APIs
 
+> [!IMPORTANT]
+> This repository is archived and no longer maintained.
+> Find the module's resources here instead:
+>
+> - **Code samples:** [mslearn-module-graph-3rd-party-apis](https://github.com/pnp/sp-dev-fx-webparts/tree/main/tutorials/mslearn-module-graph-3rd-party-apis) in the PnP [sp-dev-fx-webparts](https://github.com/pnp/sp-dev-fx-webparts) repository
+> - **Hands-on exercises:** [Microsoft Learn module](https://learn.microsoft.com/training/modules/sharepoint-spfx-graph-3rd-party-apis)
+> - **Slides:** the slide decks remain in this repository
+>
+> See the [version history](#version-history) for details.
+
 This module will introduce you to utilizing external APIs in your SharePoint Framework projects.
-
-> This module is also published as a Microsoft Learn module: [Leverage Microsoft Graph & third-party APIs](https://learn.microsoft.com/training/modules/sharepoint-spfx-graph-3rd-party-apis)
-
-## Lab - Leverage Microsoft Graph & third-party APIs
-
-The lab for this module is available in multiple units within the associated Microsoft Learn module. Use the following links to jump to the specific unit. Each Microsoft Learn unit represents a different lab exercise & demo in the presentation.
-
-- [Exercise - Call anonymous third-party REST APIs](https://learn.microsoft.com/training/modules/sharepoint-spfx-graph-3rd-party-apis/3-exercise-anonymous-apis)
-
-  In this exercise, you'll create a new SharePoint Framework project with a single client-side web part that uses React to display the results from a call to an anonymous third-party API: the NASA Image REST API.
-
-- [Exercise - Call Azure AD secured REST APIs](https://learn.microsoft.com/training/modules/sharepoint-spfx-graph-3rd-party-apis/5-exercise-azure-ad-apis)
-
-  In this exercise, you'll create a new SharePoint Framework project with a single client-side web part that uses React and Microsoft Graph to display users in the currently logged in user's directory. You'll use the Azure AD HTTP client API included in the SharePoint Framework to authenticate and call the Microsoft Graph REST API.
-
-- [Exercise - Call Microsoft Graph from SharePoint Framework components](https://learn.microsoft.com/training/modules/sharepoint-spfx-graph-3rd-party-apis/7-exercise-graph-api)
-
-  In this exercise, you'll create a new SharePoint Framework project with a single client-side web part that uses React and Microsoft Graph to display the currently logged in user's personal details in a familiar office Persona card.
-
-## Demos
-
-- [Call anonymous third-party REST APIs](./Demos/01-httpclient)
-- [Call Azure AD secured REST APIs](./Demos/02-aadhttpclient)
-- [Call Microsoft Graph from SharePoint Framework components](./Demos/03-msgraphclient)
 
 ## Watch the Module - Video
 
 This module has been recorded and is available in the SharePoint Development YouTube channel: [SharePoint Framework Training - Developing with the SharePoint Framework: Leverage Microsoft Graph & third-party APIs](https://www.youtube.com/watch?v=0zVtDn0ckBM&list=PLR9nK3mnD-OV-RPXQ3Lco845qoEy7VJoc)
 
-## Contributors
-
-| Roles                | Author(s)                                                                                                      |
-| -------------------- | -------------------------------------------------------------------------------------------------------------- |
-| Lab Manuals / Slides | Andrew Connell (Microsoft MVP, [Voitanos](//github.com/voitanos)) [@andrewconnell](//github.com/andrewconnell) |
-| QA                   | Rob Windsor (Microsoft MVP) [@rob-windsor](//github.com/rob-windsor)                               |
-| Sponsor / Support    | Vesa Juvonen (Microsoft) [@VesaJuvonen](//github.com/VesaJuvonen)                                              |
-
 ## Version history
 
 | Version |        Date        |                      Comments                      |
 | ------- | ------------------ | -------------------------------------------------- |
+| 1.21    | December 9, 2026   | Archived; code samples moved to PnP sp-dev-fx-webparts |
 | 1.20    | May 25, 2026       | FY2024Q4 content refresh; update to SPFx v1.23.0   |
 | 1.19    | December 13, 2024  | FY2025Q2 content refresh; update to SPFx v1.20.0   |
 | 1.18    | June 14, 2024      | FY2024Q4 content refresh; update to SPFx v1.19.0   |
